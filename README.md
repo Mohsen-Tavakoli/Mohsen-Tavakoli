@@ -39,8 +39,16 @@ Software engineer & tinkerer in **Edmonton, Canada** — building cloud backends
 ## 📊 GitHub Stats
 
 <p>
-  <img height="170" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Mohsen-Tavakoli&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" />&nbsp;&nbsp;
-  <img height="170" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mohsen-Tavakoli&layout=compact&theme=tokyonight&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Mohsen-Tavakoli&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Mohsen-Tavakoli&show_icons=true&count_private=true&theme=default&hide_border=true" />
+    <img height="170" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Mohsen-Tavakoli&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" />
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Mohsen-Tavakoli&layout=compact&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Mohsen-Tavakoli&layout=compact&theme=default&hide_border=true" />
+    <img height="170" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mohsen-Tavakoli&layout=compact&theme=tokyonight&hide_border=true" />
+  </picture>
 </p>
 
 ---
@@ -53,6 +61,17 @@ Software engineer & tinkerer in **Edmonton, Canada** — building cloud backends
 ![Android](https://img.shields.io/badge/Android_Tinkering-3DDC84?style=for-the-badge&logo=android&logoColor=black)
 ![Xbox](https://img.shields.io/badge/Xbox-107C10?style=for-the-badge&logo=xbox&logoColor=white)
 ![Retro RTS](https://img.shields.io/badge/Retro_RTS-Command_%26_Conquer-B22222?style=for-the-badge)
+
+<details>
+<summary><strong>🧰 On the Workbench</strong> <em>(click to peek)</em></summary>
+<br>
+
+- **Homelab:** A retired Android phone running silently at ~3W as a 24/7 4K Jellyfin media server + USB-C storage hub (no root).
+- **Second-Life Tech:** Opening up tired peripherals (mice, keyboards, small electronics), harvesting donor parts, swapping faulty modules/board components, and donating restored gear whenever I can.
+- **Hands-On DIY:** Electrical tinkering in my rig and weekend fixes around the house.
+- **Side Quests:** Dropping into public repos to hunt down bugs, contribute patches, and debloat smart devices.
+
+</details>
 
 ---
 
