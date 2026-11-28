@@ -5,7 +5,8 @@ Software engineer & tinkerer in **Edmonton, Canada** — building cloud backends
 - 🚀 **By day:** Building and running **20+ production microservices** serving **millions of requests/day** on **GCP / GKE** with **Java (Spring Boot)** & **Go**.
 - ⚡ **Performance geek:** Love chasing down nasty bottlenecks — from cutting heavy data retrievals from **120s+ to <500ms (>240x faster)** with **CQRS**, sliding-window pagination, and DB/memory tuning, to M.Sc. thesis research on cache-conscious priority queues for A* pathfinding ([Thesis](https://hdl.handle.net/20.500.14776/7931)).
 - 🐛 **Open source:** Running around public repos fixing bugs just for fun, contributing patches, and publishing cross-platform tools.
-- 🛠️ **Tinkering with:** Agentic AI coding workflows, turning retired Android phones into silent ~3W 4K Jellyfin servers, and debloating wearables & smart TVs.
+- 🛠️ **Software & homelab:** Agentic AI coding workflows, turning retired Android phones into silent ~3W 4K Jellyfin servers, and debloating wearables & smart TVs.
+- 🔧 **Hands-on & second-life tech:** Love working with my hands — DIY around the house, electrical tinkering in my rig, and giving old tech a second life by salvaging parts, replacing faulty modules/board components (mice, keyboards, etc.), and donating repaired gear whenever I can.
 
 ---
 
@@ -47,8 +48,10 @@ Software engineer & tinkerer in **Edmonton, Canada** — building cloud backends
 ## 🎮 When I'm AFK
 
 [![Jellyfin](https://img.shields.io/badge/Home_Lab-Jellyfin-00A4DC?style=for-the-badge&logo=jellyfin&logoColor=white)](https://github.com/Mohsen-Tavakoli/jellyfin-android-server)
-![Xbox](https://img.shields.io/badge/Xbox-107C10?style=for-the-badge&logo=xbox&logoColor=white)
+![DIY & Hardware Repair](https://img.shields.io/badge/DIY_%26_Hardware_Repair-F59E0B?style=for-the-badge&logo=ifixit&logoColor=white)
+![Electrical Tinkering](https://img.shields.io/badge/Rig_%26_Electrical_DIY-4B5563?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android_Tinkering-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![Xbox](https://img.shields.io/badge/Xbox-107C10?style=for-the-badge&logo=xbox&logoColor=white)
 ![Retro RTS](https://img.shields.io/badge/Retro_RTS-Command_%26_Conquer-B22222?style=for-the-badge)
 
 ---
