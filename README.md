@@ -51,6 +51,12 @@ Software engineer & tinkerer in **Edmonton, Canada** — building cloud backends
   </picture>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohsen-Tavakoli/Mohsen-Tavakoli/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohsen-Tavakoli/Mohsen-Tavakoli/output/github-snake.svg" />
+  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/Mohsen-Tavakoli/Mohsen-Tavakoli/output/github-snake-dark.svg" />
+</picture>
+
 ---
 
 ## 🎮 When I'm AFK
@@ -58,6 +64,7 @@ Software engineer & tinkerer in **Edmonton, Canada** — building cloud backends
 [![Jellyfin](https://img.shields.io/badge/Home_Lab-Jellyfin-00A4DC?style=for-the-badge&logo=jellyfin&logoColor=white)](https://github.com/Mohsen-Tavakoli/jellyfin-android-server)
 ![DIY & Hardware Repair](https://img.shields.io/badge/DIY_%26_Hardware_Repair-F59E0B?style=for-the-badge&logo=ifixit&logoColor=white)
 ![Electrical Tinkering](https://img.shields.io/badge/Rig_%26_Electrical_DIY-4B5563?style=for-the-badge)
+![Audiobooks](https://img.shields.io/badge/Audiobooks-Sci--Fi_%26_Fantasy-8B5CF6?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android_Tinkering-3DDC84?style=for-the-badge&logo=android&logoColor=black)
 ![Xbox](https://img.shields.io/badge/Xbox-107C10?style=for-the-badge&logo=xbox&logoColor=white)
 ![Retro RTS](https://img.shields.io/badge/Retro_RTS-Command_%26_Conquer-B22222?style=for-the-badge)
@@ -70,6 +77,32 @@ Software engineer & tinkerer in **Edmonton, Canada** — building cloud backends
 - **Second-Life Tech:** Opening up tired peripherals (mice, keyboards, small electronics), harvesting donor parts, swapping faulty modules/board components, and donating restored gear whenever I can.
 - **Hands-On DIY:** Electrical tinkering in my rig and weekend fixes around the house.
 - **Side Quests:** Dropping into public repos to hunt down bugs, contribute patches, and debloat smart devices.
+
+</details>
+
+<details>
+<summary><strong>🎧 Bookshelf &amp; Audiobooks</strong> <em>(click to peek)</em></summary>
+<br>
+
+**Finished**
+- *Silo Saga* — Hugh Howey
+- *The Lord of the Rings Trilogy* — J.R.R. Tolkien
+- *Harry Potter Series (Full-Cast)* — J.K. Rowling
+- *Dungeon Crawler Carl (Books 1–8)* — Matt Dinniman
+- *Dune (Book 1)* — Frank Herbert
+- *Animal Farm & 1984 (Narrated by Stephen Fry)* — George Orwell
+- *The Murderbot Diaries (Books 1–5)* — Martha Wells
+
+**On Hold**
+- *Dune Messiah* — Frank Herbert *(holding off until after the movie)*
+- *The Murderbot Diaries (Books 6–7)* — Martha Wells
+
+**Up Next (To-Listen)**
+- **Palate Cleansers & Comedy:** *The Hitchhiker's Guide to the Galaxy* (Stephen Fry), *Legends & Lattes* (Travis Baldree), *Starter Villain* (Wil Wheaton), *Born a Crime* (Trevor Noah)
+- **Sci-Fi & LitRPG:** *Project Hail Mary* (Ray Porter), *Bobiverse: We Are Legion* (Ray Porter), *He Who Fights with Monsters* (Heath Miller), *Red Rising*, *The Expanse: Leviathan Wakes*, *World War Z: The Complete Edition* (Full Cast)
+- **Fantasy:** *The First Law Trilogy: The Blade Itself* (Steven Pacey)
+- **Dystopian, Power & Realism:** *Fahrenheit 451* (Tim Robbins), *Brave New World* (Michael York), *The Handmaid's Tale* (Claire Danes), *The Dictator's Handbook*, *Nothing to Envy*, *The Prince*
+- **Classics & Historical Fiction:** *For Whom the Bell Tolls* (Campbell Scott), *David Copperfield* (Richard Armitage / Full-Cast)
 
 </details>
 
