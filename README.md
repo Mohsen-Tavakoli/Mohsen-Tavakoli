@@ -5,7 +5,7 @@ Software engineer & tinkerer in **Edmonton, Canada** — building cloud backends
 - 🚀 **By day:** Building and running **20+ production microservices** serving **millions of requests/day** on **GCP / GKE** with **Java (Spring Boot)** & **Go**.
 - ⚡ **Performance geek:** Love chasing down nasty bottlenecks — from cutting heavy data retrievals from **120s+ to <500ms (>240x faster)** with **CQRS**, sliding-window pagination, and DB/memory tuning, to M.Sc. thesis research on cache-conscious priority queues for A* pathfinding ([Thesis](https://hdl.handle.net/20.500.14776/7931)).
 - 🐛 **Open source:** Running around public repos fixing bugs just for fun, contributing patches, and publishing cross-platform tools.
-- 🛠️ **Software & homelab:** Agentic AI coding workflows, turning retired Android phones into silent ~3W 4K Jellyfin servers, and debloating wearables & smart TVs.
+- 🛠️ **Software & homelab:** Agentic AI coding workflows, offline/agentic Windows PC optimization, turning retired Android phones into silent ~3W 4K Jellyfin servers, and debloating wearables & smart TVs.
 - 🔧 **Hands-on & second-life tech:** Love working with my hands — DIY around the house, electrical tinkering in my rig, and giving old tech a second life by salvaging parts, replacing faulty modules/board components (mice, keyboards, etc.), and donating repaired gear whenever I can.
 
 ---
@@ -20,9 +20,14 @@ Software engineer & tinkerer in **Edmonton, Canada** — building cloud backends
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,go,spring,gcp,kubernetes,kafka,terraform,docker,postgres,redis,cs,dotnet,py,android,unity,githubactions,jenkins,grafana,linux,git,bash,powershell&perline=11" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=java,go,spring,gcp,kubernetes,kafka,terraform,docker,postgres,redis,cs,dotnet,py,cpp,android,unity,windows,linux,githubactions,jenkins,grafana,git,bash,powershell&perline=12" alt="Tech Stack" />
   </a>
 </p>
+
+![Cloud & Microservices](https://img.shields.io/badge/Cloud_%26_Microservices-GCP_%7C_GKE_%7C_Kafka_%7C_Terraform-4285F4?style=flat-square)
+![Performance & Systems](https://img.shields.io/badge/Systems_%26_Perf-CQRS_%7C_Windows_%7C_Android_%7C_Linux-2EA44F?style=flat-square)
+![Agentic AI Workflows](https://img.shields.io/badge/AI_Engineering-Agentic_Coding_Workflows-6E40C9?style=flat-square)
+![Observability](https://img.shields.io/badge/Observability-Dynatrace_%7C_Grafana_%7C_CI%2FCD-F59E0B?style=flat-square)
 
 ---
 
@@ -30,6 +35,7 @@ Software engineer & tinkerer in **Edmonton, Canada** — building cloud backends
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
+| **[cleanyourpc](https://github.com/Mohsen-Tavakoli/cleanyourpc)** | 100% offline USB-ready & AI-agent guided Windows 10/11 cleaner/tuner with offline `[I]nfo` cards, 90 hard-blocked guardrails, hardware audits & 1-click rollback. | `PowerShell` · `Python` · `Windows 10/11` · `CI` |
 | **[cached-partial-min-heap](https://github.com/Mohsen-Tavakoli/cached-partial-min-heap)** | Cache-conscious Cached Min-Heap & bounded Partial Min-Heap priority queues for A* pathfinding (modernized M.Sc. thesis). | `C# / .NET` · `Python` · `Unity` |
 | **[jellyfin-android-server](https://github.com/Mohsen-Tavakoli/jellyfin-android-server)** | Turn a retired Android phone into a silent, ~3W 24/7 4K Jellyfin media server + USB-C NAS without root. | `Python` · `PowerShell` · `ADB` |
 | **[ticwatch-wearos35-optimizer](https://github.com/Mohsen-Tavakoli/ticwatch-wearos35-optimizer)** | Safe Wear OS 3.5 debloater, battery/RAM optimizer, one-click restore & hardware button remapper. | `Python` · `PowerShell` · `Wear OS` |
